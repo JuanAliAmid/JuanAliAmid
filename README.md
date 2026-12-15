@@ -8,4 +8,4 @@ Los proyectos fijados en este perfil cubren distintos niveles del stack: desde H
 
 **Portfolio:** [portafolio-ali-nu.vercel.app](https://portafolio-ali-nu.vercel.app)
 **LinkedIn:** [in/juan-ali-amid](https://www.linkedin.com/in/juan-ali-amid)
-**Ubicación:** Rosario, Argentina
+**Ubicación:** Rosario, Santa Fe, Argentina
